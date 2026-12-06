@@ -16,4 +16,5 @@ summary: "A short summary."
 Post content
 ```
 
-Inline equations use `$...$`; display equations use `\[ ... \]`.
+Inline equations use `$...$`; display equations use `$$ ... $$`. Kramdown
+converts these to MathJax-compatible math markup when building the site.

@@ -3,6 +3,8 @@ description: "Notes, derivations, and curiosities from an excursion in theoretic
 url: "https://ajayrawat.github.io"
 baseurl: "/blog"
 markdown: kramdown
+kramdown:
+  math_engine: mathjax
 permalink: /:year/:month/:day/:title/
 
 exclude:
