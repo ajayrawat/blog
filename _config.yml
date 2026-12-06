@@ -1,5 +1,6 @@
 title: "Theoretical Physics Notes"
 description: "Notes, derivations, and curiosities from an excursion in theoretical physics."
+author: "Ajay Rawat"
 url: "https://ajayrawat.github.io"
 baseurl: "/blog"
 markdown: kramdown
@@ -7,6 +8,19 @@ kramdown:
   math_engine: mathjax
 permalink: /:year/:month/:day/:title/
 
+plugins:
+  - jekyll-feed
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      topic: notebook
+
 exclude:
   - Gemfile
   - Gemfile.lock
+  - README.md
+  - tools/

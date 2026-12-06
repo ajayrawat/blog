@@ -1,0 +1,39 @@
+# Topics shown on the main index, in this order. A post picks one with
+# `topic: <id>` in its front matter; posts without a topic go to `notebook`.
+# Topics with no posts are hidden automatically.
+
+- id: classical-mechanics
+  title: Classical Mechanics
+  description: Lagrangian and Hamiltonian dynamics, oscillators, central forces, rigid bodies.
+
+- id: electromagnetism
+  title: Electromagnetism
+  description: Maxwell's equations, radiation, potentials and gauge.
+
+- id: relativity
+  title: Relativity
+  description: Special and general relativity, spacetime geometry, gravitation.
+
+- id: quantum
+  title: Quantum Theory
+  description: Wave mechanics, operators, angular momentum, scattering.
+
+- id: statistical
+  title: Statistical Physics
+  description: Ensembles, entropy, phase transitions, kinetic theory.
+
+- id: fields
+  title: Field Theory
+  description: Classical and quantum fields, symmetries, Noether's theorem.
+
+- id: math-methods
+  title: Mathematical Methods
+  description: Linear algebra, special functions, complex analysis, tensors, groups.
+
+- id: computation
+  title: Computation
+  description: Numerical experiments and simulations.
+
+- id: notebook
+  title: Notebook
+  description: Plans, reading notes, and miscellany.
