@@ -1,0 +1,10 @@
+title: "Theoretical Physics Notes"
+description: "Notes, derivations, and curiosities from an excursion in theoretical physics."
+url: "https://ajayrawat.github.io"
+baseurl: "/blog"
+markdown: kramdown
+permalink: /:year/:month/:day/:title/
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
